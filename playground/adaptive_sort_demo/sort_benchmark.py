@@ -5,6 +5,8 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Callable, Iterable
 
+import utils.transport
+import utils.session
 CONFIG_PATH = Path(__file__).with_name('config.json')
 
 
